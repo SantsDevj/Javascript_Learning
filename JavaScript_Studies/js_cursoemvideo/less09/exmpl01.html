@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiro Exemplo de DOM</title>
+</head>
+<body>
+    <div id="msg">
+        Sua Mensagem
+    </div>
+    <script>
+        //Seleccionando o elemento da página
+
+        //manipulando o conteúdo
+        const msgElemnt = document.querySelector('#msg');
+        msgElemnt.innerHTML = '<strong>Interagindo com DOM</strong>'
+
+
+        //Manipulando  o estilo
+        msgElemnt.style.backgroundColor = 'blue'
+        msgElemnt.style.color = 'white'
+        
+    </script>
+</body>
+</html>

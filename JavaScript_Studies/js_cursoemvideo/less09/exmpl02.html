@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiro Exemplo de DOM</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Exemplo de Evento Listener</h1>
+    </header>
+    <div id="msg">
+        Sua Mensagem
+    </div>
+    <footer>
+        <p>Exemplo desenvolvido por Santos Edurado</p>
+    </footer>
+    <script>
+        let msg = document.querySelector('#msg')
+
+        const exibirMensagem = () =>{
+            msg.innerHTML = 'Entrou com mouse'
+        }
+        const mudarmensagem = () =>{
+            msg.innerHTML = 'Olá, Entrou no mouse'
+        }
+        msg.addEventListener('click', exibirMensagem)
+        msg.addEventListener('mouseenter', mudarmensagem)
+    </script>
+</body>
+</html>

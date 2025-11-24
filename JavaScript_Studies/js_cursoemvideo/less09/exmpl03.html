@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somar Números</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Exemplo de Evento Listener</h1>
+    </header>
+    <div id="msg">
+        <p>Insira o primeiro número: <input type="number" id="num01"></p>
+        <p>Insira o segundo número: <input type="number" id="num02"></p>
+        <input type="button" value="Calcular" id="btncalc">
+        <p id="res">
+
+        </p>
+    </div>
+    <footer>
+        <p>Exemplo desenvolvido por Santos Edurado</p>
+    <script>
+
+        let num1 = document.querySelector('#num01')
+        let num2 = document.querySelector('#num02')
+        const result = document.querySelector('#res')
+        const somarValores = () =>{
+            const n1 = Number(num1.value)
+            const n2 = Number(num2.value)
+
+
+            const somar = n1 + n2
+            result.innerHTML = `<em>A soma entre ${n1} e ${n2}, é igual a ${somar}</em>`
+        }
+        document.querySelector('#btncalc').addEventListener('click', somarValores)
+    </script>
+    </footer>
+</body>
+</html>

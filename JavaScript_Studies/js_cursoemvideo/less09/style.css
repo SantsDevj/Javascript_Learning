@@ -1,0 +1,26 @@
+header h1{
+            color: aqua;
+        }
+        body{
+            font-family: monospace;
+            background-color: black;
+            text-align: center;
+            font-size: 1.2em;
+        }
+        div{
+            background-color: white;
+            min-width: 350px;
+            max-width: 450px;
+            height: 250px;
+            margin: auto;
+            border-radius: 10px;
+        }
+        #msg{
+            padding: 20px;
+            vertical-align: bottom;
+            color: blue;
+            text-align: center;
+        }
+        footer p{
+            color: white;
+        }
