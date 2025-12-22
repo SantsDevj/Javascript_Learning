@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testar Interatividade</title>
+    <style>
+        body{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        header{
+            background-color: cyan;
+            
+        }
+        .option.list_hidden{
+            display: block;
+        }
+        header h1{
+            text-align: right;
+            color: white;
+        }
+        header > ul{
+            list-style: none;
+            color: white;
+            text-shadow: 1px 2px 1px black;
+        }
+        .list_hidden{
+            display: none;
+        }
+        header p{
+            border: solid 3px white;
+            width: 30px;
+            color: deepskyblue;
+            font-size: 1.1em;
+            padding: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Testando Interatividade</h1>
+        <p class="option">----<br>----<br>----</p>
+        <ul class="list_hidden">
+            <li>página inicial</li>
+            <li>contactos</li>
+        </ul>
+    </header>
+    <section>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusamus, eaque exercitationem illo molestiae culpa voluptatem possimus quis eos? Aliquam, sapiente. Beatae saepe sunt asperiores error, perferendis ea deserunt est inventore?</p>
+    </section>
+
+    <script>
+        const option = document.querySelector('.option')
+        const list = document.querySelector('.list_hidden')
+
+        option.addEventListener('click', exibir = () =>{
+            if(list.classList.contains('option')){
+                list.classList.remove('option')
+            } else{
+                list.classList.add('option')
+            }
+        });
+
+    </script>
+</body>
+</html>

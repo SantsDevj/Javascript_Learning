@@ -1,0 +1,49 @@
+:root{
+    --cor0: black;
+    --cor1:grey;
+    --cor2: gray;
+    --cor3: rgb(143, 188, 255);
+    --cor4: gainsboro;
+}
+
+body{
+    background-image: linear-gradient(to right, var(--cor0), var(--cor2), var(--cor1), var(--cor4));
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline-style: solid;
+    outline-color: white;
+    padding: 50px;
+    height: 800px;
+}
+div{
+    color: white;
+    border-radius: 10px;
+}
+.div01{
+    text-align: center;
+    outline-style: solid;
+    outline-color: white;
+    height: 350px;
+    max-width: 250px;
+    min-width: 150px;
+    padding: 30px;
+    margin: auto;
+}
+.button{
+    background: none;
+    border: solid 5px white;
+    color: white;
+    width: 100%;
+    display: block;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.div02{
+    margin: auto;
+    text-align: center;
+    border: solid 5px white;
+    height: 50px;
+    max-width: 100px;
+    min-width: 50px;
+    padding: 30px;
+    cursor: pointer;
+}

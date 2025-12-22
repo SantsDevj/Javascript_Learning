@@ -1,0 +1,10 @@
+{
+    "configurations": [
+        {
+            "type": "msedge",
+            "name": "http://maintitle",
+            "request": "launch",
+            "url": "http://maintitle"
+        }
+    ]
+}

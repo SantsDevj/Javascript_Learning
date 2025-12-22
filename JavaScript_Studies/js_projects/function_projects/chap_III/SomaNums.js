@@ -21,7 +21,7 @@ let valrestantes = [] //array para os valores para parâmetros restantes
 
 //Iterando sobre array para inserir valores
 for(let i = 0; i < 5; i++){
-    valrestantes.push(Number(prompt()))
+    valrestantes[i] = Number(prompt())
 }
 
 console.log(`Exibindo o resultado da Operação:\n${somaNums(valbase, valrestantes)}`);

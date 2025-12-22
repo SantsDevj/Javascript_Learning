@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM - Parte 2</title>
+    <style>
+       *{
+
+       }
+        :root{
+            --cor0: black;
+            --cor1:grey;
+            --cor2: gray;
+            --cor3: rgb(143, 188, 255);
+            --cor4: gainsboro;
+        }
+        body{
+            background-image: linear-gradient(to right, var(--cor0), var(--cor2), var(--cor1), var(--cor4));
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        #maintitle{
+            font-size: 2em;
+        }
+        div{
+            margin-bottom: 100px;
+        }
+        .conteiner h1{
+            text-align: center;
+        }
+        .conteiner{
+            border-radius: 10px;
+            padding: 10px;
+            margin: auto;
+            min-width: 276px;
+            max-width: 850px;
+            height: 300px;
+            background-image: linear-gradient(to right, var(--cor0), var(--cor2), var(--cor1), var(--cor4));
+            color: white;
+            outline-style:  solid;
+            outline-color: white;
+        }
+        .conteiner ul{
+            margin: 10px;
+            border-radius: 10px;
+            background-color: white;
+            color: black;
+            list-style-type: none;
+            list-style-position: inside;
+            padding: 10px;
+        }
+        .conteiner > ul > li{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="conteiner">
+        <h1 id="maintitle">Filmes Favoritos</h1>
+        <!--Space between -->
+        <ul>
+            <li class="item01"> <span>Neo </span>The Matrix</li>
+                
+            <li class="item01">Star Wars</li>
+            <li class="item01">Harry Potter</li>
+            <li class="item01">Lord of the Rings</li>
+            <li class="item01">Marvel</li>
+        </ul>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

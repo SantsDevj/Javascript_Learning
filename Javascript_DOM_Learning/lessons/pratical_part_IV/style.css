@@ -1,0 +1,39 @@
+:root{
+    --cor0: black;
+    --cor1:grey;
+    --cor2: gray;
+    --cor3: rgb(143, 188, 255);
+    --cor4: gainsboro;
+}
+
+.hidden_content{
+    display: none;
+}
+
+.hidden_content.reveal_btn{
+    display: block;
+}
+
+body{
+    background-image: linear-gradient(to right, var(--cor0), var(--cor2), var(--cor1), var(--cor4));
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+
+
+button{
+    background: none;
+    color: white;
+    outline-style: solid;
+    border-radius: 20px;
+    width: 650px;
+    
+    height: 250px;
+    font-size: 1.3em;
+}
+reveal_btn{
+    width: 250px;
+}
