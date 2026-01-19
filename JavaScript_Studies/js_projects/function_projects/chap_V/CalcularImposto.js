@@ -1,5 +1,5 @@
 const calcularImposto = (base, taxa) =>{
-    function calculo(){
+    calculo = () =>{
         return `O resultado do cálculo do imposto é igual à ${base * taxa}`
     }
     return calculo()

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delegação de Eventos</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        background-color: lightgray;
+        font-family: 'Franklin Gothic Medium';
+    }
+
+    header{
+        background-color: lightslategray;
+        color: white;
+        height: 80px;
+        padding: 5px;
+        text-align: center;
+        vertical-align: bottom;
+    }
+    section{
+        width: 500px;
+        margin: auto;
+        text-align: justify;
+        background-color: lightcyan;
+        padding: 20px;
+        color: lightslategrey;
+        border-radius: 10px;
+    }
+    .p1{
+        background-color: aliceblue;
+        padding: 10px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+    .p2{
+        background-color: lightgreen;
+        padding: 10px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+    .p3{
+        background-color: lightseagreen;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    div{
+        padding-top: 10px;
+       text-align: center;
+    }
+    button{
+        background: none;
+        padding: 20px;
+        border-radius: 20px;
+        color: lightslategray;
+    }
+    button:active{
+        background-color: lightslategrey;
+        color: lightcyan;
+    }
+</style>
+<body>
+    <header>
+        <h1>Exemplo de Delegação de Eventos</h1>
+    </header>
+    <section class="main-content">
+        <p class="p1">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cum, voluptates suscipit nemo fuga porro facilis quo vero commodi. Voluptatum, atque ab. Quod eius praesentium iste veniam vel harum nobis dolores.</p>
+        <p class="p2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tenetur ipsa fuga assumenda asperiores explicabo exercitationem blanditiis suscipit voluptate, aspernatur error! Tempore praesentium quas dolore perspiciatis architecto aliquam labore quaerat facere?</p>
+        <p class="p3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus ipsum fugit consectetur quis quam? Doloremque et harum ipsa nostrum eum possimus impedit? Consectetur praesentium quibusdam assumenda. Animi nesciunt facilis nam.</p>
+
+        <div>
+            <button>Acionar Evento</button>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+:root{
+    --cor0: black;
+    --cor1:grey;
+    --cor2: gray;
+    --cor3: rgb(143, 188, 255);
+    --cor4: gainsboro;
+}
+
+body{
+    background-image: linear-gradient(to right, var(--cor0), var(--cor2), var(--cor1), var(--cor4));
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: solid 10px white;
+    height: 800px;
+    margin: 0px;
+}
+
+ul{
+    margin-top: 30px;
+    color: white;
+    width: 120px;
+    margin: auto;
+    border: solid 5px white;
+    padding: 20px;
+    border-radius: 10px;
+    list-style: none;
+    text-align: center;
+}
+li{
+    border: solid 1px white;
+    padding: 5px;
+    border-radius: 2px;
+    margin-top: 5px;
+    width: 100px;
+}
