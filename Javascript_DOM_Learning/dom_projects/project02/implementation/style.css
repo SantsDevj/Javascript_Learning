@@ -1,0 +1,21 @@
+.leftImg{
+    background-color: blue;
+    height: 50vh;
+    padding: 30px;
+}
+
+.rightImg{
+    background-color: red;
+    height: 50vh;
+    padding: 30px;
+
+}
+.conteiner{
+    columns: 2;
+    column-gap: 0vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 750px;
+    transform: translate(-50%, -50%);
+}

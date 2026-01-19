@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    justify-content: center;
+    background-image: url(dom_ex02_img.png);
+    height: 100vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header{
+    width: 50%;
+    padding: 30px;
+    text-align: center;
+    margin: 20px auto;
+    color: white;
+    background-image: linear-gradient(to right, rgba(0, 128, 0, 0.425), rgba(0, 158, 0, 0.479), rgba(0, 230, 0, 0.342));
+    font-family: 'Lato', sans-serif;
+    text-transform: uppercase;
+    border-radius: 20px;
+}
+.conteiner .vers{
+    width: 550px;
+    margin: auto;
+    font-family: 'Lato', sans-serif;
+}
+.cont_princ p{
+    width: auto;
+    height: auto;
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 255, 21);
+    font-size: 1.2em;
+    font-family: Tahoma;
+    text-shadow: 1px 2px 1px black;
+}
+.vers_cont{
+    font-family: verdana;
+
+
+}
+.vers{
+    width: 100%;
+    height: auto;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.603);
+    text-transform: uppercase;
+    border-radius: 20px;
+    padding: 15px;
+    color: rgb(255, 255, 255);
+    line-height: 30px;
+    box-shadow: 2px 1px 1px rgba(0, 0, 0, 0.521);
+    
+}
+.ref_bibl{
+    text-transform: none;
+    color: rgb(0, 197, 0);
+}
+
+.btn-vers{
+    margin-top: 25px;
+    padding: 10px;
+    width: 175px;
+    background-color: rgba(255, 255, 255, 0.767);
+    color: rgb(0, 128, 0);
+    border-radius: 10px;
+    font-size: 1.1em;
+}
+.btn-vers:hover{
+    color: white;
+    background-color: green;
+    transition: .5s;
+}
+.btn-vers:active{
+    background-color: rgba(255, 255, 255, 0.767);
+    color: rgb(0, 128, 0);
+    transition: .3s;
+}
