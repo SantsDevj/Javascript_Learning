@@ -1,21 +1,75 @@
-.leftImg{
-    background-color: blue;
-    height: 50vh;
-    padding: 30px;
+body{
+    background: linear-gradient(to right, yellow, orange) no-repeat center center/cover;
+    background-attachment: fixed;
+    height: 100vh;
+    font-family: Tahoma;
 }
+
 
 .rightImg{
-    background-color: red;
-    height: 50vh;
-    padding: 30px;
+    position: relative;
+    border-radius: 20px;
+    padding:30px;
+    background-image: linear-gradient(to right, orange, red);
+    height: 450px;
+    
+    min-width: 350px;
+    max-width: 650px;
+    box-shadow: 1px 0 5px rgba(0, 0, 0, 0.486);
 
 }
+
 .conteiner{
-    columns: 2;
-    column-gap: 0vh;
-    position: absolute;
     top: 50%;
     left: 50%;
-    width: 750px;
     transform: translate(-50%, -50%);
+    position: absolute;
+    
 }
+.rightImg h1{
+    text-align: center;
+}
+#email{
+    width: 300px;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 15px;
+    border: 1px solid black;
+    font-size: 1.3em;
+}
+#passwrd{
+    font-size: 1.3em;
+    width: 300px;
+    border-radius: 15px;
+    border: 1px solid black;
+    padding: 10px;
+    margin: 20px;
+}
+#campos{
+    background-color: rgba(255, 255, 0, 0.527);
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 1px 0 5px rgba(0, 0, 0, 0.486);
+    height: 250px;
+    
+    
+}
+#campos button{
+    text-align: center;
+    width: 150px;
+    left: 50%;
+    
+    transform: translate(-50%, -50%);
+    position: absolute;
+    background: none;
+    border:1px solid black;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 1.3em;
+}
+#campos > button:hover{
+    transition-duration: .7s;
+    background-image: linear-gradient(to right, red, orangered, orange);
+    color: white;
+}
+

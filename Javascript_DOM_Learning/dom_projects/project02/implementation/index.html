@@ -4,24 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    
     <title>Login Site</title>
 </head>
 <body>
     <div class="conteiner">
 
-        <div class="leftImg">
-            <h1>Cadstre-se no sistema</h1>
-        </div>
         <div class="rightImg">
             <h1>Seja Bem-vindo de Volta!</h1>
-            <p>Email</p>
-            <input type="text" name="nome" id="nome">
-            <p>Palavra Passe</p>
-            <input type="text" name="passwrd" id="passwrd">
-            <p></p>
-            <button>Entrar</button>
+            <div id="campos">
+                <input type="text" name="nome" id="email" placeholder="Email">
+                <br>
+                <input type="text" name="passwrd" id="passwrd" placeholder="Palavra-passe">
+                <p></p>
+                <button id="btn">Entrar</button>
+            </div>
         </div>
         
     </div>
+
+    <script src="scripts.js"></script>
 </body>
 </html>
