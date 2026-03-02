@@ -1,0 +1,21 @@
+const privateProps = new WeakMap()
+
+class Programmer{
+    constructor(name, language){
+        privateProps.set(this, {
+            name: name,
+            language: language,
+            work: () =>{
+                console.log(`${privateProps.get(this).name} is coding in ${privateProps.get(this).language}`);
+                
+            }
+        })
+
+    }
+    code(){
+        privateProps.get(this).work()
+    }
+}
+
+const programmer = new Programmer('Santos', 'java')
+programmer.code()
